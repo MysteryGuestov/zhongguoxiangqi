@@ -1,0 +1,24 @@
+# Qt Creator local settings and indexes
+/.qtcreator/
+/.qtc_clangd/
+*.pro.user
+*.pro.user.*
+
+# qmake cache and generated build files
+/.qmake.stash
+/.qmake.cache
+/Makefile
+/Makefile.*
+/object_script.*
+
+# Build outputs and deployed runtime libraries
+/debug/
+/release/
+/build/
+/build-*/
+
+# Generated Qt sources
+/ui_*.h
+/moc_*.cpp
+/moc_predefs.h
+/qrc_*.cpp
